@@ -13,5 +13,5 @@ def play_game():
         else:
             print("too high.")
     print("thank you for playing the game.")
-
+    
 play_game()
